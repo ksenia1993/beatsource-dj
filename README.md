@@ -75,3 +75,4 @@ Hot cues are stored in the local library database, not in the catalog. Export a 
 Beatsource DJ is a desktop client for the Beatsource streaming catalog and is not affiliated with or endorsed by Beatsource or its parent companies. Catalog availability depends on your active Beatsource subscription. Windows is a trademark of Microsoft Corporation.
 
 <!-- m:20a8a99712 -->
+
